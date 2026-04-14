@@ -1,0 +1,4 @@
+max_depth: 3
+paths:
+- description: This directory contains all the documents files.
+  path: /home/martin/Documents/obsidian_vault

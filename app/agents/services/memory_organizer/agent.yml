@@ -1,0 +1,19 @@
+subjects:
+  -
+    name: "Personal identity"
+    description: "Personal informations such as name, language, birthdate, etc."
+  -
+    name: "Professional Identity"
+    description: "Professional information such as job title, company, career goals, etc."
+  -
+    name: "Health and Wellness"
+    description: "Information related to health, fitness, nutrition, etc."
+  -
+    name: "Finance and Investments"
+    description: "Financial information such as income, expenses, investments, trading, stocks, bitcoin, etc."
+  -
+    name: "Life Context"
+    description: "Personal context such as family, friends, hobbies, interests, major life events, etc."
+  - 
+    name: "Preferences"
+    description: "User preferences such as communication style, scheduling preferences, etc."
